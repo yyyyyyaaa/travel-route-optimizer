@@ -1,0 +1,117 @@
+{
+  "distance_km": 1200,
+  "alpha": 15,
+  "passengers": 2,
+  "stopover_mode": false,
+  "routes": [
+    {
+      "id": "direct_flight_baseline",
+      "name": "Direct Flight Baseline (Fictional City A -> City B)",
+      "is_direct_baseline": true,
+      "legs": [
+        {
+          "name": "City A Metro to Airport",
+          "mode": "metro",
+          "price_cny": 6,
+          "duration_min": 50
+        },
+        {
+          "name": "Direct Flight (bare fare + current taxes)",
+          "mode": "flight",
+          "depart_time": "10:30",
+          "arrive_time": "12:45",
+          "price_cny": 780,
+          "extra_fee_cny": 200,
+          "duration_min": 135,
+          "buffer_min": 120
+        },
+        {
+          "name": "City B Airport Express Bus",
+          "mode": "bus",
+          "price_cny": 20,
+          "duration_min": 45
+        }
+      ]
+    },
+    {
+      "id": "overnight_sleeper_lodging_offset",
+      "name": "Overnight Sleeper Train (with 1-night lodging offset)",
+      "lodging_saving_cny": 120,
+      "legs": [
+        {
+          "name": "City A Metro to Rail Station",
+          "mode": "metro",
+          "price_cny": 4,
+          "duration_min": 30
+        },
+        {
+          "name": "Overnight Express Sleeper",
+          "mode": "train",
+          "depart_time": "21:15",
+          "arrive_time": "08:30",
+          "price_cny": 340,
+          "duration_min": 675,
+          "buffer_min": 30
+        },
+        {
+          "name": "City B Metro to Downtown",
+          "mode": "metro",
+          "price_cny": 3,
+          "duration_min": 25
+        }
+      ]
+    },
+    {
+      "id": "early_springboard_plus_rail",
+      "name": "Early Springboard Flight + Regular Rail Tail (triggers off-hours warning)",
+      "legs": [
+        {
+          "name": "Daytime Metro Placeholder (check first train!)",
+          "mode": "metro",
+          "price_cny": 7,
+          "duration_min": 60
+        },
+        {
+          "name": "Springboard Flight to Hub C",
+          "mode": "flight",
+          "depart_time": "07:20",
+          "arrive_time": "09:15",
+          "price_cny": 320,
+          "extra_fee_cny": 200,
+          "duration_min": 115,
+          "buffer_min": 120
+        },
+        {
+          "name": "Regular Train Hard Seat (Hub C -> City B)",
+          "mode": "train",
+          "depart_time": "10:40",
+          "arrive_time": "12:10",
+          "price_cny": 25,
+          "duration_min": 90,
+          "buffer_min": 30,
+          "wait_before_min": 85
+        },
+        {
+          "name": "City B Bus",
+          "mode": "bus",
+          "price_cny": 2,
+          "duration_min": 30
+        }
+      ]
+    },
+    {
+      "id": "shared_repositioning_ev",
+      "name": "Repositioning EV Rental (2 passengers sharing road costs)",
+      "legs": [
+        {
+          "name": "One-way EV Rental + Insurance + Charging + Tolls",
+          "mode": "rental",
+          "shared_cost": true,
+          "price_cny": 720,
+          "duration_min": 780,
+          "buffer_min": 30
+        }
+      ]
+    }
+  ]
+}
